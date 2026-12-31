@@ -27,6 +27,7 @@ Every release is:
 
 | Release | SHA-256 | VirusTotal |
 |---|---|---|
+| 1.8.0 | `78d82cadc908936fee3c24fbf747a953d921cde7c241ec7298b086e89f7740a7` | [View scan report](https://www.virustotal.com/gui/file/78d82cadc908936fee3c24fbf747a953d921cde7c241ec7298b086e89f7740a7/detection) |
 | 1.7.9 | `9ce155ed3bb860066bdcc4300fa342b285600b4b31608794f02428bd1a26dd33` | [View scan report](https://www.virustotal.com/gui/file/9ce155ed3bb860066bdcc4300fa342b285600b4b31608794f02428bd1a26dd33/detection) |
 | 1.7.8 | `e50c7cf884bc19e904ebcc10ad19471110429d2ccee7d163288236182f20913b` | [View scan report](https://www.virustotal.com/gui/file/e50c7cf884bc19e904ebcc10ad19471110429d2ccee7d163288236182f20913b/detection) |
 | 1.7.7 | `efea813acbd1cde144ed2b3463ebf0bdaf3c747753a7ff796345eccec2462400` | [View scan report](https://www.virustotal.com/gui/file/efea813acbd1cde144ed2b3463ebf0bdaf3c747753a7ff796345eccec2462400/detection) |
